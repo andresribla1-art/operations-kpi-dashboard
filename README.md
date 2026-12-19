@@ -2,7 +2,7 @@
 
 This dashboard comes from my work at Bafing S.A.C. in Lima, Peru, from January 2022 to March 2025. I built the HR function there from zero, for more than 150 people. But my work was not only office HR. A big part was operations in state projects.
 
-![Dashboard with simulated data](docs/hr-dashboard.png)
+![Dashboard with simulated data](docs/operations-kpi-report.png)
 
 The numbers in the demo are simulated. I cannot publish real company numbers. The structure, the KPI and the way of reporting are real. In the company, this reporting was in Power BI.
 

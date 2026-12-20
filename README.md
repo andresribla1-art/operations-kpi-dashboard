@@ -1,12 +1,12 @@
-# HR and Operations KPI Dashboard
+# Operations KPI Dashboard
 
-This dashboard comes from my work at Bafing S.A.C. in Lima, Peru, from January 2022 to March 2025. I built the HR function there from zero, for more than 150 people. But my work was not only office HR. A big part was operations in state projects.
+This dashboard comes from my work at Bafing S.A.C. in Lima, Peru, from January 2022 to March 2025. A big part of my work was operations in state projects, with more than 150 people. I also built the HR function there from zero.
 
 ![Dashboard with simulated data](docs/operations-kpi-report.png)
 
 The numbers in the demo are simulated. I cannot publish real company numbers. The structure, the KPI and the way of reporting are real. In the company, this reporting was in Power BI.
 
-**Live demo:** https://andresribla1-art.github.io/hr-kpi-dashboard/dashboard.html
+**Live demo:** https://andresribla1-art.github.io/operations-kpi-dashboard/dashboard.html
 
 ## What my work really was
 
